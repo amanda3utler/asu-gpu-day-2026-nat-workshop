@@ -1,0 +1,9 @@
+[project]
+name = "nat-training-aiq-researcher"
+description = "Module 3: AI-Q Deep Research Agent"
+requires-python = ">=3.12"
+dependencies = [
+    "ipykernel>=7.0",
+    "jupyterlab>=4.0",
+    "python-dotenv>=1.0",
+]

@@ -1,0 +1,2 @@
+[nat.components]
+simple_llm_call = simple_llm_call.register

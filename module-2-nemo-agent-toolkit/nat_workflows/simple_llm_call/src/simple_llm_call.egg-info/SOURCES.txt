@@ -1,0 +1,11 @@
+pyproject.toml
+src/simple_llm_call/__init__.py
+src/simple_llm_call/register.py
+src/simple_llm_call/simple_llm_call_function.py
+src/simple_llm_call.egg-info/PKG-INFO
+src/simple_llm_call.egg-info/SOURCES.txt
+src/simple_llm_call.egg-info/dependency_links.txt
+src/simple_llm_call.egg-info/entry_points.txt
+src/simple_llm_call.egg-info/requires.txt
+src/simple_llm_call.egg-info/top_level.txt
+src/simple_llm_call/configs/config.yml

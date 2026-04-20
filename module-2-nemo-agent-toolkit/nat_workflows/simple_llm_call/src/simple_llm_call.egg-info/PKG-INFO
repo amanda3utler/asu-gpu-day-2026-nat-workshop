@@ -1,0 +1,7 @@
+Metadata-Version: 2.4
+Name: simple_llm_call
+Version: 0.0.0
+Summary: Custom NeMo Agent Toolkit Workflow
+Classifier: Programming Language :: Python
+Requires-Python: >=3.12
+Requires-Dist: nvidia-nat[langchain]
